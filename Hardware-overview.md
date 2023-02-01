@@ -1,4 +1,5 @@
 # Zynq-7000
+Zybo Zynq 7000 is a development board based on the Xilinx Zynq-7000 All Programmable System-on-Chip (APSoC) device. The device combines an ARM Cortex-A9 processor with programmable logic. The board includes various peripherals such as USB, Ethernet, SD card, and audio codec, which can be controlled by both the processor and the programmable logic.
 
 # ADC
 XADC Zybo zynq 7000 for MIDIController
