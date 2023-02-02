@@ -1,3 +1,8 @@
+# ADC
+To read from the ADC we followed and then modified the official demo by Diligent, which features driving LEDs based on voltage levels on ADC channels.
+
+ADC test results:
+![04_ADC](https://user-images.githubusercontent.com/115942416/216229184-798995d1-8994-4cbd-9a35-7e5254c3891b.png)
 
 # Event Handler
 Event handler (found in `event_handler.v`) takes currently selected channel and velocity (which is essentially processed data from ADC), compares previously recorded velocity for a given channel and builds MIDI frames based on that information.
