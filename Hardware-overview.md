@@ -27,6 +27,13 @@ We are connected to the following ports:
 - CHANNEL[4:0] – Channel selection outputs.
 - DRDY – Data ready signal for the DRP
 
+# Custom made board
+To model a MIDI keyboard, we've decided to make an array of 10 keys based on the following schematic
+![Bez nazwy](https://user-images.githubusercontent.com/115942416/216228201-b457b1fb-00d5-4deb-849a-792b30e01e1a.png)
+
+We are able to set the velocity parameter by changing the resistance on the potentiometer and simulate `NOTE ON` and `NOTE OFF` events by flipping the switch on and off. Since the ADC takes input between 0 and 1v and we are powering our board with 3,3V taken directly from the Zybo board, the 22k resistor in series with the potentiometer lowers the voltage range on the potentiometer (which has a range of 0-10k) down to a range we can use.
+
+
 
 
 
