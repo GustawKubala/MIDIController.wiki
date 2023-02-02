@@ -4,6 +4,22 @@ To read from the ADC we followed and then modified the official demo by Diligent
 ADC test results:
 ![04_ADC](https://user-images.githubusercontent.com/115942416/216229184-798995d1-8994-4cbd-9a35-7e5254c3891b.png)
 
+## Configuration of the ADC:
+
+- DADDR[6:0] - Output data bus for the DRP
+- DCLK - Clock input for the DRP
+- DEN -  Enable signal for the DRP
+- DI[15:0] – Input Data bus for DRP
+- DWE – Write enable for the DRP
+- VAUXP[3:0] – four positive auxiliary analog input
+- VAUXN[3:0] – four negative auxiliary analog input
+- DO[15:0] – Output data bus for the DRP
+- VP – Positive analog input
+- VN – Negative analog input
+- EOC – End of conversion signal. This signal transition to active-High at the end of an ADC conversion when the measurement is written to the status register.
+- CHANNEL[4:0] – Channel selection outputs.
+- DRDY – Data ready signal for the DRP
+
 # Event Handler
 Event handler (found in `event_handler.v`) takes currently selected channel and velocity (which is essentially processed data from ADC), compares previously recorded velocity for a given channel and builds MIDI frames based on that information.
 
