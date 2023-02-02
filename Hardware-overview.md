@@ -17,8 +17,9 @@ To model a MIDI keyboard, we've decided to make an array of 10 keys based on the
 We are able to set the velocity parameter by changing the resistance on the potentiometer and simulate `NOTE ON` and `NOTE OFF` events by flipping the switch on and off. Since the ADC takes input between 0 and 1v and we are powering our board with 3,3V taken directly from the Zybo board, the 22k resistor in series with the potentiometer lowers the voltage range on the potentiometer (which has a range of 0-10k) down to a range we can use.
 
 ![aaaa](https://user-images.githubusercontent.com/115942416/216231660-52c4231c-8730-4347-bc15-7d43a656d2af.jpg)
-
-
+Top left - breadboard with two key modules used in early testing (it's bottom "-" rail was temporarily used to connect unused pins to ground).
+Top rigth - Zybo 7000.
+Bottom - etched and soldered PCB with eight key modules, four of which were connected at the time.
 
 
 
