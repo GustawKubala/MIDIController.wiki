@@ -22,4 +22,4 @@ PISO shift register serves to turn 24 bit words into a stream of bits that can b
 Simulated PISO:
 ![01_PISO_behav](https://user-images.githubusercontent.com/115942416/216219870-ad1f632f-0b65-42c9-8a6c-fc06e9cc8bb7.png)
 
-PISO module checks the most significant bit of it's `din` input, since each MIDI fram starts with `1`. If it encounters a `1`, the ability to receive more data is disabled by driving the `ready` signal low and the shift register outputs serial data to the `dout` output.
+PISO module checks the most significant bit of it's `din` input, since each MIDI frame starts with `1`. If it encounters a `1`, the ability to receive more data is disabled by driving the `ready` signal low and the shift register outputs serial data to the `dout` output.
