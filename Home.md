@@ -2,9 +2,11 @@
 MIDIController was created as an university project for a Design Laboratory class. Based on the Zybo 7000, which was used to read analog inputs form a custom made keyboard that simulated a piano key action and send MIDI frames based on the inputs.
 
 # Goal of the project
-The aim of the project was to synthesize and implement a MIDI code by using a Zybo Zynq 7000, ADC and an external module that simulates a piano.
+The aim of the project was to synthesize and implement a MIDI Controller capable of sending simple MIDI messages based on the readout of the ADC built in on the Zybo 7000 board.
 
 # What is MIDI?
-MIDI is short for Musical Instrument Digital Interface. It allows music instruments, computers and hardware to communicate. MIDI does not transmit sound, but it transmits musical notes, time and speed of the received information. Then the device that received the information can play music.
+MIDI stands for Musical Instrument Digital Interface. It allows music instruments, computers and hardware to communicate. MIDI does not transmit sound, but instead transmits messages that carry the note's value, velocity which in most applications stand for how hard that note was pressed/released and by sychronizing the transmitter and receiver, it also carries information about when the particular key was pressed or released.. Then the device that received the information can play music or process that information in some other way.
+
+For our purposes we are treating MIDI as a message system and not a transmission protocol (since the same MIDI information can be sent using protocols different than MIDI such as UART, for which trasmission speeds and encapsulation differ). And based on the input from our custom made PCB, we want to build and send MIDI frames carrying NOTE ON and NOTE OFF messages. 
 
 
